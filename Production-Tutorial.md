@@ -14,6 +14,10 @@ The mainboard PCB can be fabricated with a thickness of 0.8-1.0mm. I recommend 0
 
 ![USBMETER-V1.5](https://raw.githubusercontent.com/Canmi21/USBMETER-V1.5/main/assets/MB-1.0mm.png)
 
+![USBMETER-V1.5](https://raw.githubusercontent.com/Canmi21/USBMETER-V1.5/main/assets/SMT-Finish.png)
+
+![USBMETER-V1.5](https://raw.githubusercontent.com/Canmi21/USBMETER-V1.5/main/assets/SMT-Final.png)
+
 **Note:** Ensure to check for virtual soldering of the LGA pins of the main controller.
 
 5. **Sandwich PCB**
