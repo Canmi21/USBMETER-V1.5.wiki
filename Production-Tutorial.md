@@ -23,10 +23,11 @@ The mainboard PCB can be fabricated with a thickness of 0.8-1.0mm. I recommend 0
 5. **Sandwich PCB**
 The sandwich PCB provides [EDA](https://github.com/Canmi21/USBMETER-V1.5/releases/tag/USBMETER-V1.5) files and [Gerber files](https://github.com/Canmi21/USBMETER-V1.5/releases/tag/Gerber). If using the default Gerber files, they need to be separated into two pieces of border, and then soldered onto the mainboard after fitting the screen. Please refer to the image below.
 
+![USBMETER-V1.5](https://raw.githubusercontent.com/Canmi21/USBMETER-V1.5/main/assets/EP-Diagram.png)
+
 6. **Acrylic**
 After completing the above steps, use a soldering iron to melt the solder wire to fix the screws, mainboard, and sandwich structure frame together, replacing the position of the M.2 screws. Then, use a temperature-controlled soldering iron to heat and solder the slotted bottom plate and the copper pillar of the mainboard together, recommended at 230°C. Finally, use UV adhesive to bond the screen and the top layer of acrylic. The bottom layer of acrylic can be bonded together using adhesives such as 502, 304. Please refer to the image below after completion.
 
+![USBMETER-V1.5](https://raw.githubusercontent.com/Canmi21/USBMETER-V1.5/main/assets/main.png)
 
-
-
-
+![USBMETER-V1.5](https://raw.githubusercontent.com/Canmi21/USBMETER-V1.5/main/assets/BA-Finish.png)
