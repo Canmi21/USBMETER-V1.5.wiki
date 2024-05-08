@@ -15,6 +15,7 @@
 6. Fixed a bug where the CC line direction was misjudged in pass-through mode when connecting to certain chargers.
 7. Fixed an ERROR display issue when reading EMARKER in cables longer than 7m.
 
+## I2C
 ### IIC Testing Program Update
 1. Increased IIC scanning frequency.
 2. Added a test to continuously toggle screen pin high and low levels to check for cold solder on the ESP32.
@@ -84,7 +85,8 @@ Note: If encountering a flashing screen when entering OTA, hold the + key while 
 11. After registration, the version information interface displays the device's SN and registration information.   
 (Note: In version 1.1.9, the method to enter OTA update changed to holding the - key on power-up; it is recommended to use OTA upgrade, as TTL upgrade will lose all stored data including registration information).
 
-## 1.2.1 Emergency Bug Fix
+## 1.2.1 
+### Emergency Bug Fix
 1. Fixed an issue where initial registration verification failed.
 2. Fixed an issue where entering QC deception for the second time displayed as unsupported.
 3. Enabled internal pull-up for buttons to prevent cold solder from causing the interface to freeze.
