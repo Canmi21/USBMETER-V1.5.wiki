@@ -12,7 +12,7 @@ The PCB section of this project is divided into two parts: the mainboard and the
 4. **Mainboard PCB**
 The mainboard PCB can be fabricated with a thickness of 0.8-1.0mm. I recommend 0.8mm. In this case, I am using 1.0mm. For soldering, I recommend using SMT stencil to print solder paste corresponding to the shape and placing components according to the provided [iBOM](https://github.com/Canmi21/USBMETER-V1.5/releases/tag/iBOM) reference table. Please refer to the image below.   
 
-![USBMETER-V1.5](https://raw.githubusercontent.com/Canmi21/USBMETER-V1.5/main/assets/USBMETER-V1.5-SMT01.jpg)
+![USBMETER-V1.5](https://raw.githubusercontent.com/Canmi21/USBMETER-V1.5/main/assets/MB-1.0mm.png)
 
 **Note:** Ensure to check for virtual soldering of the LGA pins of the main controller.
 
